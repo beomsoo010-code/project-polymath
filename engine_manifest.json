@@ -1,0 +1,41 @@
+{
+  "version": "v3.4",
+  "engines": [
+    {
+      "id": "models",
+      "name": "엔진 1: 100대 멘탈 모델 지식 그래프 & 복합 케이스 시뮬레이터",
+      "tabId": "tab-models",
+      "features": ["canvas-graph-100", "node-hover-tooltip", "domain-filter", "case-40-simulator", "default-on-blind-anonymized-cases", "side-by-side-effects-ev-diff", "quantitative-ev-reference", "zero-precheck-blindspot-backlog-hook"]
+    },
+    {
+      "id": "bayes",
+      "name": "엔진 2: 베이즈 확률 업데이트 & 초예측 캘리브레이션 도장",
+      "tabId": "tab-bayes",
+      "features": ["blind-neutral-50-initial-prior", "sequential-4-5-clues", "lr-noise-filter-badge", "log-odds-calibrated-trap-diagnostics", "brier-018-pass-tier", "aggregate-superforecasting-panel", "bayes-trajectory-chart"]
+    },
+    {
+      "id": "fermi",
+      "name": "엔진 3: 페르미 추정 & 제1원리 분해 랩",
+      "tabId": "tab-fermi",
+      "features": ["variable-tree-builder", "interval-arithmetic", "log10-order-error", "ci-capture-check", "spoiler-free-structure-hint", "oat-log-variance-sensitivity", "fermi-tornado-chart"]
+    },
+    {
+      "id": "memory",
+      "name": "엔진 4: 비주얼 기억의 궁전 설계기 & 파인만 논리 해체 스튜디오",
+      "tabId": "tab-memory",
+      "features": ["2d-floorplan-palace", "drag-reposition-loci", "all-loci-aggregated-sm2-recall", "feynman-4-step", "live-jargon-detector", "zero-optimism-rubric-guard", "red-team-3-pairs", "feynman-sm2-review-queue"]
+    },
+    {
+      "id": "dashboard",
+      "name": "엔진 5: 365일 의식적 연습 관제 대시보드",
+      "tabId": "tab-dashboard",
+      "features": ["bio-floor-sleep-aerobic-error-focus-logger", "sleep-65h-lock-warning", "deliberate-error-12-20-check", "calibration-curve-chart", "sm2-due-today-list", "honest-zero-floor-7-domain-radar", "quota-safe-localstorage", "backup-prototype-pollution-guard"]
+    },
+    {
+      "id": "evolution",
+      "name": "엔진 6: 자가 검증 & 콘텐츠 지속 보완·진화 프레임워크",
+      "tabId": "tab-evolution",
+      "features": ["full-only-stage-gatekeeper", "quick-diagnostic-non-promoting", "dynamic-variant-question-rotation", "pre-post-longitudinal-delta", "default-strict-multi-sample-practical-gates", "forced-chapter-regression", "evolution-backlog-tracker", "backlog-json-md-export", "json-md-knowledge-patcher", "prototype-pollution-guard", "snapshot-rollback", "ai-upgrade-prompt-generator"]
+    }
+  ]
+}

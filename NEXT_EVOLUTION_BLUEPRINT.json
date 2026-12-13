@@ -1,0 +1,200 @@
+{
+  "project": "PROJECT POLYMATH",
+  "blueprintVersion": "v3.4 -> v3.5 / v4.0",
+  "baselineAudit": {
+    "version": "v3.4",
+    "model": "gemini-4-neon (thinkingLevel=XHIGH)",
+    "scores": {
+      "science_rigor": 19,
+      "practical_transfer": 19,
+      "self_evolution": 18,
+      "bible_density": 19,
+      "software_quality": 19,
+      "total": 94
+    },
+    "verifiedMetrics": {
+      "bibleChapters": 28,
+      "bibleTotalChars": 364850,
+      "citationsSSOT": 603,
+      "unitTests": "CORE MATH & VALIDATOR UNIT TESTS PASSED",
+      "e2eTests": "20/20 PASS (336 assertions across HTTP and standalone file://, 0 console/page errors)",
+      "printHtmlQA": "28 TOC links, 31 h2 headers, 0 raw LaTeX leaks, 0 errors"
+    }
+  },
+  "v3_5_immediate_hardening": [
+    {
+      "id": "EVO-35-01",
+      "priority": "high",
+      "sourceAuditor": "software_architect",
+      "targets": ["app/js/core/patchValidator.js", "app/js/engines/fermiLab.js"],
+      "defect": "validatePatchPayload() does not assert Array.isArray(f.pitfalls) && f.pitfalls.length >= 1, while fermiLab.js calls active.pitfalls.map() directly and crashes if a patched Fermi problem omits pitfalls. Also check unique model links (new Set(m.links).size >= 4).",
+      "remediation": "Enforce pitfalls array (min length 1) and difficulty bounds (1..5) in patchValidator.js, deduplicate model links length check with new Set(m.links).size >= 4, and add (active.pitfalls || []) null guard in fermiLab.js.",
+      "acceptanceTest": "Unit test rejecting Fermi patch without pitfalls; E2E submission of a patched Fermi item without runtime error."
+    },
+    {
+      "id": "EVO-35-02",
+      "priority": "medium",
+      "sourceAuditor": "software_architect",
+      "targets": ["app/js/engines/evolution.js"],
+      "defect": "While examActive=true, switching to another Engine 6 subtab calls stopTimer() and pauses countdown indefinitely, enabling unlimited time pausing.",
+      "remediation": "Store wall-clock expiresAt = Date.now() + remainingSec * 1000 per question (or lock subtabs via confirmAction prompt while examActive=true) so elapsed real time deducts accurately upon subtab return.",
+      "acceptanceTest": "Playwright test asserting timer decreases across real elapsed wall-clock wait during subtab excursion."
+    },
+    {
+      "id": "EVO-35-03",
+      "priority": "medium",
+      "sourceAuditor": "polymath_strategist",
+      "targets": ["app/js/engines/evolution.js", "app/js/engines/mentalModels.js"],
+      "defect": "Stage 2 evaluatePracticalGates() counts caseLogs submitted with blindMode=false, allowing post-spoiler analysis to fulfill blind Stage 2 quota.",
+      "remediation": "Filter uniqCases in evaluatePracticalGates() with .filter((c) => c.blindMode !== false) (preserving compatibility with legacy records) and display an inline notice in mentalModels.js when blindMode is switched OFF.",
+      "acceptanceTest": "Playwright test showing a case submitted with blindMode OFF does not advance Stage 2 practical gate count."
+    },
+    {
+      "id": "EVO-35-04",
+      "priority": "medium",
+      "sourceAuditor": "polymath_strategist",
+      "targets": ["app/js/engines/evolution.js"],
+      "defect": "buildUpgradePrompt() requests new cases/bayes/fermi/benchmark items while showing empty [] arrays in its JSON schema snippet, risking field mismatches from external LLMs.",
+      "remediation": "Populate minimal valid single-item templates for cases, bayes, fermi, and benchmark inside buildUpgradePrompt() matching patchValidator.js required keys.",
+      "acceptanceTest": "Parse the generated schema example snippet and verify it satisfies validatePatchPayload()."
+    },
+    {
+      "id": "EVO-35-05",
+      "priority": "medium",
+      "sourceAuditor": "software_architect",
+      "targets": ["app/js/core/store.js", "app/js/main.js", "app/js/engines/dashboard.js"],
+      "defect": "importFullBackup() omits inner validation for customPassages, palaces, and patchSnapshots; mergeArrayById('chapter') overwrites part/partTitle metadata on Markdown bibleChapters patches; theme cycling resets unsaved view state; dashboard SM-2 links do not focus specific palace/passage IDs.",
+      "remediation": "Validate customPassages/palaces/patchSnapshots item schemas inside importFullBackup(), shallow-merge { ...existing, ...incoming } on bibleChapters patches to retain part metadata, avoid destroying unsaved form state on theme switch, and pass palaceId/passageId via navContext from SM-2 due cards.",
+      "acceptanceTest": "Corrupt customPassages/palaces backup rejection tests + SM-2 deep-link focus E2E check."
+    },
+    {
+      "id": "EVO-35-06",
+      "priority": "low",
+      "sourceAuditor": "cognitive_scientist",
+      "targets": ["app/js/core/math.js"],
+      "defect": "computeFermiSensitivity() falls back to input variable log10(high/low) whenever OAT evaluation hits rLow.est <= 0 or rHigh.est <= 0 on subtraction chains, misordering output variance share.",
+      "remediation": "Measure output span via safe clamped log span or normalized linear output range |rHigh - rLow| / max(eps, |baseEst|) consistently on subtraction-boundary nodes.",
+      "acceptanceTest": "Unit test with subtraction node approaching zero verifying sensitivity share reflects output delta rather than raw input ratio."
+    },
+    {
+      "id": "EVO-35-07",
+      "priority": "low",
+      "sourceAuditor": "cognitive_scientist",
+      "targets": ["app/js/core/math.js"],
+      "defect": "On strong Step 1 signals (absELogLr >= 0.35), monotonic movement toward newly revealed prior from Step 0 blind 50% can still increment signal overreactionCount alongside prior deviation.",
+      "remediation": "When i === 0 && movingTowardPrior && |uCur - exactProbs[1]| < |userProbs[0] - exactProbs[1]|, suppress redundant overreaction flagging and attribute strictly to initial prior gap.",
+      "acceptanceTest": "Unit test covering Step 0=0.50, prior=0.04, strong signal, Step 1 partial convergence verifying zero spurious overreaction."
+    },
+    {
+      "id": "EVO-35-08",
+      "priority": "low",
+      "sourceAuditor": "polymath_strategist",
+      "targets": ["app/js/engines/memoryFeynman.js", "app/js/engines/evolution.js"],
+      "defect": "Feynman Stage 1 coreStructure allows verbatim copying of active.text, and Stage exams swap only 4/20 items dynamically.",
+      "remediation": "Block high verbatim substring overlap against normText(active.text) in evaluateFeynmanInputs(), and expand dynamic parameter templates from 4 to 8 items per stage (40% of 20-item gate).",
+      "acceptanceTest": "Unit + Playwright test blocking verbatim active.text copy into #fy-core and verifying 8 dynamic items on repeat full attempts."
+    },
+    {
+      "id": "EVO-35-09",
+      "priority": "low",
+      "sourceAuditor": "cognitive_scientist",
+      "targets": ["scripts/fix_v31_citations.py", "data/citations.json", "bible/ch01.md"],
+      "defect": "Hesse (1966) and Kauffman (1993) remain [B], Popper (1934) and Popper (1959) coexist, and ch01.md limitation note mentions '현 v3.3 프로토콜'.",
+      "remediation": "Re-evaluate Hesse (1966) and Kauffman (1993) toward [P] theoretical monograph grading, unify Popper (1934/1959) canonical key, and update ch01.md wording to version-agnostic phrasing.",
+      "acceptanceTest": "validate_all.mjs ALL CHECKS PASSED after citation rebuild."
+    }
+  ],
+  "v4_0_frontier_horizons": [
+    {
+      "id": "V4-01",
+      "title": "Murphy Brier Decomposition & Calibration Curve Diagnostics",
+      "description": "Compute and plot Reliability, Resolution, and Base Uncertainty components across Engines 2 & 6 so learners see whether Brier gains stem from discrimination vs probability conservatism.",
+      "targetChapters": [17, 20, 25]
+    },
+    {
+      "id": "V4-02",
+      "title": "Local 2-Parameter Logistic (2PL) Adaptive Gatekeeper Bank",
+      "description": "Assign empirical difficulty and discrimination parameters to a 160-item benchmark bank with local maximum-information next-item selection while maintaining zero external API cost.",
+      "targetChapters": [26, 28]
+    },
+    {
+      "id": "V4-03",
+      "title": "Cross-Domain Blind Far-Transfer Synthesis Corpus (+20 Cases, +15 Bayes, +15 Fermi)",
+      "description": "Expand high-stakes multi-domain scenarios blending constitutional/administrative dispute reasoning, semiconductor yield physics, epidemiological confounding, and systemic liquidity spirals.",
+      "targetChapters": [8, 14, 15, 21, 24]
+    }
+  ],
+  "starter_patch_v3_5": {
+    "patchMeta": {
+      "id": "patch-blueprint-v3_5-starter",
+      "targetVersion": "v3.5",
+      "summary": "v3.5 후속 진화 스타터 패치: 적응형 관문(M102), 다중 도메인 전환 위기 케이스(C41), 강신호-기저율 분리 검증 문항(Q421) 추가",
+      "author": "PROJECT POLYMATH Evolution Architect"
+    },
+    "models": [
+      {
+        "id": "M102",
+        "name": "메타인지 캘리브레이션 드리프트 감지",
+        "en": "Metacognitive Calibration Drift",
+        "domain": "PSY",
+        "principle": "단기 적중 연승 이후 학습자의 사후 확신도가 실제 해상도 상승 속도보다 빠르게 팽창해 과신 갭이 체계적으로 벌어지는 비대칭 현상이다(Lichtenstein, Fischhoff, & Phillips, 1982) [A].",
+        "when": "연속 3회 이상 예측 적중 직후 고위험 의사결정에서 포지션 비중이나 확신도 슬라이더를 상향하려 할 때.",
+        "misuse": "초기 성공 원인이 운이나 완만한 기저율이었음에도 개인 통찰력으로 귀인하여 검증 관문을 생략하는 행위.",
+        "example": "모의 진단 6문항을 연달아 맞힌 전략가가 확률 보정 점검 없이 95% 확신도를 고정했다가 꼬리 위험 반례 1건으로 Brier 0.25 이상 손실을 입는다 [P].",
+        "question": "최근의 적중 연승이 실제 해상도(Resolution) 개선인지, 단기 표본 운에 의한 확신도 드리프트인지 분해했는가?",
+        "links": ["M015", "M022", "M055", "M089"]
+      }
+    ],
+    "cases": [
+      {
+        "id": "C41",
+        "title": "글로벌 해운 얼라이언스 수에즈 우회 장기화에 따른 다중 공급망 Bullwhip 연쇄 위기",
+        "blindTitle": "핵심 해상 병목 장기 우회 국면에서 제조·유통 3계층 동시 재고 파동 사건",
+        "category": "경영위기",
+        "difficulty": 4,
+        "blindSituation": "전 세계 물동량의 14%가 통과하던 운하 병목이 120일 이상 차단되며 선박 항해 일수가 편도 14일 지연되었다. 하류 유통사는 결품을 막기 위해 발주량을 평시의 1.8배로 증액했고, 항만 체선으로 컨테이너 회전율이 28% 급락하자 해운 운임이 4.2배 급등했다. 현금 전환 주기가 42일에서 95일로 늘어나며 중소 납품사의 운전자본 고갈이 동시다발적으로 진행 중이다.",
+        "situation": "글로벌 해상 초크포인트(M037) 우회 장기화로 항로 리드타임이 14일 증가하자 유통사의 과잉 발주가 채찍 효과(M092)를 촉발해 운임 4.2배 폭등과 중소 공급사 유동성 동결을 동시에 일으킨 2024년형 복합 공급망 위기다.",
+        "blindQuestion": "유통사 발주 1.8배 증액 관행이 본사의 장기 계약 운송비와 공급망 현금흐름을 어떻게 파괴하는지 1·2·3차 파급효과와 대응 구조를 설계하라.",
+        "question": "병목(M037)·시간 지연(M091)·채찍 효과(M092)·에르고딕성(M025)을 교차 적용해 단기 발주 급증이 시스템 붕괴로 이어지는 메커니즘을 도출하라.",
+        "evReference": "조기 항공 대체수송 전환(추가 비용 1억 달러 · 파산 회피 확률 90%) 기대 순익 +1.6억 달러 vs 해운 단가 유지 및 과잉 발주 고수(공급사 연쇄 도산 45% · 결품 손실 4.8억 달러) 기대 순손실 -0.9억 달러",
+        "keyModels": ["M037", "M091", "M092", "M025"],
+        "analysis": "병목(M037)과 시간 지연(M091)이 맞물린 3계층 공급망에서 하류 유통사의 1.8배 과잉 발주는 채찍 효과(M092)를 증폭시켜 상류 항만·설비 정체를 가중시킨다. 동시에 95일로 늘어난 현금 전환 주기는 평균 기대값과 무관하게 중소 공급사의 유동성 파산(비에르고딕 흡수장벽 M025)을 유발하므로 운임 단가 고수 대신 조기 대체 운송과 투명한 발주 상한 연동이 필수적이다.",
+        "effects": {
+          "first": [
+            "항해 리드타임 14일 연장과 공컨테이너 회전율 28% 하락이 운송 파이프라인에 즉시 재고 공백과 운임 4.2배 급등을 유발한다."
+          ],
+          "second": [
+            "지연을 인지한 하류 유통사의 1.8배 공황 발주가 상류로 갈수록 증폭되는 채찍 효과(M092)를 낳아 공장 설비와 항만 터미널 병목(M037)을 겹쳐 마비시킨다."
+          ],
+          "third": [
+            "운임 급등과 대금 정산 지연이 중소 부품사의 운전자본 한계(비에르고딕 파산 장벽 M025)를 돌파해, 6개월 뒤 항로가 정상화되어도 핵심 공급사가 이미 청산되어 회복 불가능한 공급 절벽이 고착된다."
+          ]
+        },
+        "blindSpots": [
+          "운임 상승만 보고 단가 협상에 매몰되어 시간 지연(M091) 루프가 만든 하류 1.8배 과잉 발주 신호를 차단하지 못하는 오류",
+          "평균 마진율 계산(앙상블 EV)에 가려 95일 현금 전환 주기가 협력사에 가하는 단기 유동성 파산 임계점(M025)을 간과함",
+          "해운 운임 정점 직후 선박이 일시에 도착할 때 발생하는 역방향 과잉 재고 폭락(2차 채찍 역전) 대비 미비"
+        ],
+        "commonTrap": "현재 매주 들어오는 비정상 발주 급증(1.8배)을 실질 최종 수요 구조 성장으로 착각해 장기 생산 설비 증설까지 승인하는 추세 외삽 함정"
+      }
+    ],
+    "benchmark": [
+      {
+        "id": "Q421",
+        "stage": 4,
+        "type": "model",
+        "chapters": [25, 26],
+        "prompt": "[v3.5 보강 문항] 연속 적중 직후 학습자의 사후 확신도 평균이 실제 정답률보다 14pp 이상 급등하며(M102) 실전 Brier Score가 악화될 때, 이를 인지과학적으로 분해해 교정하는 최우선 조치는?",
+        "options": [
+          "확신도 캘리브레이션 드리프트를 감안해 직전 성공 케이스의 기저율과 해상도 기여분을 분리 점검하고 blind 적정 확신 구간으로 재보정한다",
+          "단기 연승이 실력 상승의 확정 증거이므로 다음 관문부터 모든 문항 확신도를 95%로 고정해 Brier 보너스를 노린다",
+          "Brier 악화를 막기 위해 전 문항 확신도를 50%에 영구 고정해 해상도를 0으로 낮춘다",
+          "확신도 슬라이더를 제거하고 정답 여부만 이진 기록해 메타인지 오차를 은폐한다"
+        ],
+        "answer": 0,
+        "explanation": "단기 적중 연승 뒤에는 실제 해상도(Resolution)보다 확신도가 과도하게 상승하는 캘리브레이션 드리프트(Lichtenstein et al., 1982)가 발생한다. 기저율과 독립 반증 근거를 재검토해 확신도를 실제 정답률에 맞춰 재정렬해야 Brier Score가 개선된다.",
+        "timeLimitSec": 90
+      }
+    ]
+  }
+}

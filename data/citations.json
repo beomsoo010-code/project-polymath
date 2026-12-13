@@ -1,0 +1,3026 @@
+{
+  "version": "v3.4",
+  "gradeScale": {
+    "A": "메타분석 또는 대규모 사전등록 무작위 대조시험(RCT)에서 능동 통제군 대비 일관되게 확인된 근거",
+    "B": "다수 통제 실험·핵심 종설에서 일관되나 효과크기·조건·기전 논쟁이 존재하는 근거",
+    "C": "소규모 파일럿·관찰·단일 실험·동물모델 기반의 예비 근거",
+    "P": "실무 경험칙·고전 저서·공학 설계 휴리스틱(시스템 지표로 지속 검증 필요)"
+  },
+  "canonicalCitations": [
+    {
+      "key": "Abrami et al., 2015",
+      "grade": "A",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Acar, Tarakci, & van Knippenberg, 2019",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 2회 인용)"
+    },
+    {
+      "key": "Adams, Converse, Hales, & Klotz, 2021",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Adesope et al., 2017",
+      "grade": "A",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Adler & Van Doren, 1972",
+      "grade": "P",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 8회 인용)"
+    },
+    {
+      "key": "Ahrens, 2017",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Ainslie et al., 2008",
+      "grade": "C",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Akaike, 1974",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Akerlof, 1970",
+      "grade": "P",
+      "note": "경제학 이론 모형: 정보 비대칭과 역선택(레몬 시장)"
+    },
+    {
+      "key": "Alfieri, Nokes-Malach, & Schunn, 2013",
+      "grade": "A",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Allen, 1991",
+      "grade": "A",
+      "note": "양면적 설득 메시지 메타분석"
+    },
+    {
+      "key": "Allison, 1971",
+      "grade": "C",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Alpert & Raiffa, 1982",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Andersson, 2019",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Aristotle, 기원전 4세기",
+      "grade": "P",
+      "note": "고전 철학 문헌: 제1원리와 논증 구조"
+    },
+    {
+      "key": "Arkes & Blumer, 1985",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Armstrong, Denniston, & Gordon, 1975",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Aron, Robbins, & Poldrack, 2014",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Arrow & Fisher, 1974",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Arrow, 1963",
+      "grade": "P",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Arthur, 1989",
+      "grade": "P",
+      "note": "경제학 이론 모형: 수확체증·기술 경로의존(Economic Journal)"
+    },
+    {
+      "key": "Asch, 1956",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 2회 인용)"
+    },
+    {
+      "key": "Aston-Jones & Cohen, 2005",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Axelrod, 1984",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Baddeley & Hitch, 1974",
+      "grade": "B",
+      "note": "작업기억 다성분 고전 모델"
+    },
+    {
+      "key": "Baddeley, Thomson, & Buchanan, 1975",
+      "grade": "B",
+      "note": "단어 길이 효과 및 음운 루프 2초 시연 한계"
+    },
+    {
+      "key": "Balliet et al., 2011",
+      "grade": "A",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Balliet, 2010",
+      "grade": "A",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Banas & Rains, 2010",
+      "grade": "A",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Bar-Hillel, 1980",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Barber & Odean, 2001",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Barnett & Ceci, 2002",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Barnett & Hansen, 1996",
+      "grade": "C",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Barnett, van der Pols, & Dobson, 2005",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Baron & Hershey, 1988",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Baron et al., 2017",
+      "grade": "C",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Bartlett, 1932",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Basiri et al., 2016",
+      "grade": "P",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 2회 인용)"
+    },
+    {
+      "key": "Basner et al., 2011",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Bastiat, 1850",
+      "grade": "P",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 2회 인용)"
+    },
+    {
+      "key": "Bayes, 1763",
+      "grade": "P",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Bazerman & Samuelson, 1983",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Beaty et al., 2016",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Beaty et al., 2018",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Belenky et al., 2003",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Beneish, 1999",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Benjamin, 2019",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Bergs et al., 2014",
+      "grade": "A",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Bernoulli, 1683",
+      "grade": "P",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Bernoulli, 1713",
+      "grade": "P",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Bernoulli, 1738",
+      "grade": "P",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 2회 인용)"
+    },
+    {
+      "key": "Berres & Erdfelder, 2021",
+      "grade": "A",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Berridge & Robinson, 1998",
+      "grade": "C",
+      "note": "동물 모델 기반 도파민 쾌락 대 유인가 분리 연구"
+    },
+    {
+      "key": "Bettencourt et al., 2007",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Beyerstein, 1999",
+      "grade": "P",
+      "note": "비판적 신경과학 종설: 뇌의 10% 신화 논증 반박"
+    },
+    {
+      "key": "Bezos, 2016",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 3회)"
+    },
+    {
+      "key": "Bickel, Hammel, & O'Connell, 1975",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 2회 인용)"
+    },
+    {
+      "key": "Bikhchandani et al., 1992",
+      "grade": "P",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Bilalić, McLeod, & Gobet, 2008",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 2회 인용)"
+    },
+    {
+      "key": "Birkhoff, 1931",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Bisra et al., 2018",
+      "grade": "A",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Bjork & Bjork, 1992",
+      "grade": "B",
+      "note": "코퍼스 표준 근거등급 SSOT 등재"
+    },
+    {
+      "key": "Bjork & Bjork, 2011",
+      "grade": "B",
+      "note": "코퍼스 표준 근거등급 SSOT 등재"
+    },
+    {
+      "key": "Bjork, 1994",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Bjork, Dunlosky, & Kornell, 2013",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Blau, 1970",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Bliss & Lømo, 1973",
+      "grade": "C",
+      "note": "동물(토끼 해마) 장기강화(LTP) 최초 전기생리학 실증"
+    },
+    {
+      "key": "Bloch, 1980",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Blunt & Karpicke, 2014",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Bond & Smith, 1996",
+      "grade": "A",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Borbély, 1982",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Botvinick et al., 2001",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Bower, 1970",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Box, 1976",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Breiman, 1961",
+      "grade": "P",
+      "note": "수리통계 증명: 점근적 최적 자본 성장률과 켈리 기준"
+    },
+    {
+      "key": "Brembs et al., 2013",
+      "grade": "C",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Brier, 1950",
+      "grade": "P",
+      "note": "코퍼스 표준 근거등급 SSOT 등재"
+    },
+    {
+      "key": "Briscoe et al., 2006",
+      "grade": "P",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Brooks & Lack, 2006",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Brooks, 1975",
+      "grade": "P",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 2회 인용)"
+    },
+    {
+      "key": "Brown et al., 1992",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Brown et al., 2024",
+      "grade": "A",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Brunmair & Richter, 2019",
+      "grade": "A",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 3회)"
+    },
+    {
+      "key": "Brysbaert, 2019",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Buchanan, 1969",
+      "grade": "P",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Buehler, Griffin, & Ross, 1994",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 2회 인용)"
+    },
+    {
+      "key": "Buffett, 1996",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Buffey et al., 2022",
+      "grade": "A",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Bunge et al., 2005",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Burdakov et al., 2006",
+      "grade": "C",
+      "note": "동물(마우스) 포도당에 의한 오렉신 뉴런 억제 전기생리학 실험"
+    },
+    {
+      "key": "Button et al., 2013",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Bönstrup et al., 2019",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "CAIB, 2003",
+      "grade": "C",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "CFPB, 2016",
+      "grade": "C",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Cai et al., 2009",
+      "grade": "C",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Camerer et al., 1989",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Camerer et al., 2004",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Campbell, 1979",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Capen et al., 1971",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Carlisle, 2017",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Carro et al., 2000",
+      "grade": "C",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Carter et al., 2018",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 4회)"
+    },
+    {
+      "key": "Cepeda et al., 2006",
+      "grade": "A",
+      "note": "254개 연구 분산 학습 메타분석"
+    },
+    {
+      "key": "Cepeda et al., 2008",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Chandler, 1990",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 2회 인용)"
+    },
+    {
+      "key": "Chang et al., 2012",
+      "grade": "A",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Chang et al., 2015",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Chang, Chen, Mellers, & Tetlock, 2016",
+      "grade": "B",
+      "note": "표준 근거등급 엄격 심사 정렬"
+    },
+    {
+      "key": "Chesterton, 1929",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 3회)"
+    },
+    {
+      "key": "Chi et al., 1989",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Chi et al., 1994",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Chi, Feltovich, & Glaser, 1981",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 8회 인용)"
+    },
+    {
+      "key": "Choi et al., 1999",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Choudhry, Fletcher, & Soumerai, 2005",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Chrysikou, 2019",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Churchill, 1940",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Cialdini, 1984",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Ciria et al., 2023",
+      "grade": "A",
+      "note": "Nature Human Behaviour 운동-인지 우산 리뷰"
+    },
+    {
+      "key": "Clauset, Shalizi, & Newman, 2009",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 3회 인용)"
+    },
+    {
+      "key": "Coase, 1937",
+      "grade": "P",
+      "note": "경제학 고전 이론: 기업의 본질과 거래 비용"
+    },
+    {
+      "key": "Coase, 1960",
+      "grade": "P",
+      "note": "경제학 고전 이론: 사회적 비용과 재산권 정리"
+    },
+    {
+      "key": "Cohen & Siegelman, 2010",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 2회 인용)"
+    },
+    {
+      "key": "Cohen, 1988",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Cole et al., 1999",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Connelly et al., 2011",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Cools & D'Esposito, 2011",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Corbetta & Shulman, 2002",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Coricelli & Nagel, 2009",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Cortright, 1970",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Costinot & Donaldson, 2012",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 2회 인용)"
+    },
+    {
+      "key": "Cotman, Berchtold, & Christie, 2007",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Cowan, 2001",
+      "grade": "B",
+      "note": "Behavioral and Brain Sciences 종설: 성인 작업기억 용량 4±1 청크"
+    },
+    {
+      "key": "Craik & Lockhart, 1972",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Craik & Tulving, 1975",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Cramton & Schwartz, 2000",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Crick, Barnett, Brenner, & Watts-Tobin, 1961",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Cronin, Gonzalez, & Sterman, 2009",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Croson & Donohue, 2006",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Czeisler et al., 1999",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Darwin, 1859",
+      "grade": "P",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Darwin, 1887",
+      "grade": "P",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 3회 인용)"
+    },
+    {
+      "key": "Deci, Koestner, & Ryan, 1999",
+      "grade": "A",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Dehaene, 2003",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Dennett, 2013",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Descartes, 1637",
+      "grade": "P",
+      "note": "근대 인식론 고전: 방법서설과 체계적 회의"
+    },
+    {
+      "key": "DiMaggio & Powell, 1983",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Diamond et al., 2019",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Diekelmann & Born, 2010",
+      "grade": "B",
+      "note": "코퍼스 표준 근거등급 SSOT 등재"
+    },
+    {
+      "key": "Dixit & Pindyck, 1994",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Doherty et al., 1979",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Drake et al., 2013",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Dresler et al., 2017",
+      "grade": "B",
+      "note": "Neuron 장소법 6주 훈련 뇌 네트워크 재편 RCT"
+    },
+    {
+      "key": "Duckworth et al., 2016",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 2회 인용)"
+    },
+    {
+      "key": "Duncker, 1945",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 4회)"
+    },
+    {
+      "key": "Dunlosky et al., 2013",
+      "grade": "B",
+      "note": "Psychological Science in the Public Interest 체계적 종설: 10대 학습 기법 효용 평가"
+    },
+    {
+      "key": "Dunstan et al., 2012",
+      "grade": "B",
+      "note": "코퍼스 표준 근거등급 SSOT 등재"
+    },
+    {
+      "key": "Dwyer, Hogan, & Stewart, 2012",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Dörner, 1996",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Ebbinghaus, 1885",
+      "grade": "P",
+      "note": "19세기 N=1 자가 실험 고전: 망각 곡선과 분산 효과"
+    },
+    {
+      "key": "Ebrahim et al., 2013",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Eddy, 1982",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Edwards, 1968",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 4회)"
+    },
+    {
+      "key": "Egger et al., 1997",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Eppler & Mengis, 2004",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Erickson et al., 2011",
+      "grade": "B",
+      "note": "유산소 운동 해마 부피 RCT(120명)"
+    },
+    {
+      "key": "Ericsson & Kintsch, 1995",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 3회)"
+    },
+    {
+      "key": "Ericsson & Pool, 2016",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Ericsson, 2006",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Ericsson, Krampe, & Tesch-Römer, 1993",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 2회 인용)"
+    },
+    {
+      "key": "Evans, Barston, & Pollard, 1983",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Falck et al., 2017",
+      "grade": "C",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Falkenhainer, Forbus, & Gentner, 1989",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Ferster & Skinner, 1957",
+      "grade": "P",
+      "note": "행동주의 강화 일정 체계화 고전 저서"
+    },
+    {
+      "key": "Fields, 2008",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Fiorella & Mayer, 2013",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Fiorella & Mayer, 2016",
+      "grade": "B",
+      "note": "코퍼스 표준 근거등급 SSOT 등재"
+    },
+    {
+      "key": "Fiorillo, Tobler, & Schultz, 2003",
+      "grade": "C",
+      "note": "비인간 영장류 도파민 불확실성 발화 전기생리학 실험"
+    },
+    {
+      "key": "Firth et al., 2018",
+      "grade": "A",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Fischhoff & Beyth-Marom, 1983",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Fischhoff, 1975",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 3회 인용)"
+    },
+    {
+      "key": "Fischhoff, 1982",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Fisher & Ury, 1981",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Fisher, 1935",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Fiske & Taylor, 1984",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Fleming, 2001",
+      "grade": "C",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Flower, 1979",
+      "grade": "C",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Flyvbjerg, 2006",
+      "grade": "B",
+      "note": "참조 클래스 예측"
+    },
+    {
+      "key": "Flyvbjerg, 2008",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Flyvbjerg, Holm, & Buhl, 2002",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Foer, 2011",
+      "grade": "C",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Forrester, 1961",
+      "grade": "P",
+      "note": "코퍼스 표준 근거등급 SSOT 등재"
+    },
+    {
+      "key": "Forrester, 1971",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Franklin, 1791",
+      "grade": "P",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Frederick et al., 2009",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Frederick, Loewenstein, & O'Donoghue, 2002",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Froemke, Merzenich, & Schreiner, 2007",
+      "grade": "C",
+      "note": "동물(설치류) 미주/기저핵 아세틸콜린 피질 가소성 실험"
+    },
+    {
+      "key": "Furnham & Boo, 2011",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Gal & Rucker, 2018",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Galileo, 1638",
+      "grade": "P",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Gall, 1975",
+      "grade": "P",
+      "note": "Systemantics: 작동하는 복잡계는 작동하는 단순계에서 진화"
+    },
+    {
+      "key": "Galla & Duckworth, 2015",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Galton, 1886",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Gardiner et al., 2023",
+      "grade": "A",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Gawande, 2009",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Gentner & Jeziorski, 1993",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Gentner, 1983",
+      "grade": "B",
+      "note": "구조 사상 이론"
+    },
+    {
+      "key": "Gentner, Loewenstein, & Thompson, 2003",
+      "grade": "B",
+      "note": "코퍼스 표준 근거등급 SSOT 등재"
+    },
+    {
+      "key": "Gentner, Rattermann, & Forbus, 1993",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 3회 인용)"
+    },
+    {
+      "key": "Gibson et al., 2014",
+      "grade": "C",
+      "note": "동물(마우스) 광유전학 기반 적응적 수초화 실험"
+    },
+    {
+      "key": "Gick & Holyoak, 1980",
+      "grade": "B",
+      "note": "방사선 문제 유추 전이 실험"
+    },
+    {
+      "key": "Gick & Holyoak, 1983",
+      "grade": "B",
+      "note": "코퍼스 표준 근거등급 SSOT 등재"
+    },
+    {
+      "key": "Gigerenzer & Brighton, 2009",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Gigerenzer & Hoffrage, 1995",
+      "grade": "B",
+      "note": "자연빈도 베이즈 추론 실험"
+    },
+    {
+      "key": "Gigerenzer et al., 2007",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Gleick, 1992",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Glenberg et al., 1982",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Gneezy & Rustichini, 2000",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Goel & Dolan, 2003",
+      "grade": "C",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Goldin & Rouse, 2000",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Goldratt & Cox, 1984",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Goldstein et al., 2008",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Gollwitzer & Sheeran, 2006",
+      "grade": "A",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 2회 인용)"
+    },
+    {
+      "key": "Goodhart, 1975",
+      "grade": "P",
+      "note": "코퍼스 표준 근거등급 SSOT 등재"
+    },
+    {
+      "key": "Grace, 1991",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Graham, 1949",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Gruber, 1974",
+      "grade": "C",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Gruber, 1981",
+      "grade": "C",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Guilbault et al., 2004",
+      "grade": "A",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 2회 인용)"
+    },
+    {
+      "key": "Hafting et al., 2005",
+      "grade": "C",
+      "note": "동물(설치류) 내후각 피질 격자 세포 전기생리학 발견"
+    },
+    {
+      "key": "Hagger et al., 2016",
+      "grade": "A",
+      "note": "자아고갈 23개 연구실 사전등록 재현 실패"
+    },
+    {
+      "key": "Haghayegh et al., 2019",
+      "grade": "A",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Halford, Wilson, & Phillips, 1998",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 2회 인용)"
+    },
+    {
+      "key": "Haller & Krauss, 2002",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Hannan & Freeman, 1984",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Hardin, 1968",
+      "grade": "P",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 2회 인용)"
+    },
+    {
+      "key": "Harrison & Horne, 2000",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Hart et al., 2009",
+      "grade": "A",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Hayek, 1945",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Hayes & Flower, 1980",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Hayes, Petrov, & Sederberg, 2015",
+      "grade": "B",
+      "note": "표준 근거등급 엄격 심사 정렬"
+    },
+    {
+      "key": "Haynes et al., 2009",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Hebb, 1949",
+      "grade": "P",
+      "note": "이론 신경심리학 고전: 세포 집합체와 시냅스 동시 발화 가설"
+    },
+    {
+      "key": "Hebert et al., 2016",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Heckman, 1979",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Helm et al., 2011",
+      "grade": "C",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Hesse, 1966",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Hill, 1965",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Hofmann et al., 2012",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 2회 인용)"
+    },
+    {
+      "key": "Hogarth, Lejarraga, & Soyer, 2015",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Holmstrom & Milgrom, 1991",
+      "grade": "P",
+      "note": "경제학 이론 모형: 다중과업 주인-대리인(Multitask Agency)"
+    },
+    {
+      "key": "Holmström, 1979",
+      "grade": "P",
+      "note": "정보경제학 이론 모형: 도덕적 해이와 관측가능성"
+    },
+    {
+      "key": "Hubel & Wiesel, 1970",
+      "grade": "C",
+      "note": "동물(고양이) 시각피질 결정적 시기 전기생리학·박탈 실험"
+    },
+    {
+      "key": "Huygens, 1657",
+      "grade": "P",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Ioannidis, 2005",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Jacob & Levitt, 2003",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 3회 인용)"
+    },
+    {
+      "key": "Jacobi, 1829",
+      "grade": "P",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Janis, 1972",
+      "grade": "C",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Jansson & Smith, 1991",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Jensen & Meckling, 1976",
+      "grade": "P",
+      "note": "코퍼스 표준 근거등급 SSOT 등재"
+    },
+    {
+      "key": "Jones & Harris, 1967",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 2회 인용)"
+    },
+    {
+      "key": "Jorion, 2000",
+      "grade": "B",
+      "note": "LTCM 파생포지션·VaR 붕괴 정량 사례 분석 논문(European Financial Management)"
+    },
+    {
+      "key": "Kable & Glimcher, 2007",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Kagel & Levin, 1986",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Kahneman & Frederick, 2002",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Kahneman & Klein, 2009",
+      "grade": "B",
+      "note": "코퍼스 표준 근거등급 SSOT 등재"
+    },
+    {
+      "key": "Kahneman & Lovallo, 1993",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 3회)"
+    },
+    {
+      "key": "Kahneman & Tversky, 1973",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Kahneman & Tversky, 1979",
+      "grade": "B",
+      "note": "코퍼스 표준 근거등급 SSOT 등재"
+    },
+    {
+      "key": "Kahneman & Tversky, 1982",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Kahneman et al., 1990",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Kahneman, Sibony, & Sunstein, 2021",
+      "grade": "P",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Kamin & Rachlinski, 1995",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Kang & Pashler, 2012",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Kaplan et al., 2016",
+      "grade": "C",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Karpicke & Blunt, 2011",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 3회)"
+    },
+    {
+      "key": "Karpicke & Roediger, 2008",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Karpicke, Lehman, & Aue, 2014",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Katz & Shapiro, 1985",
+      "grade": "P",
+      "note": "경제학 이론 모형: 네트워크 외부성과 호환성 경쟁"
+    },
+    {
+      "key": "Kauffman, 1993",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Kaufman, 2005",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Kelly, 1956",
+      "grade": "P",
+      "note": "정보이론 수리 모델: 로그 효용 기반 최적 베팅 비율"
+    },
+    {
+      "key": "Kenett, Anaki, & Faust, 2014",
+      "grade": "C",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Keppel & Underwood, 1962",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Kerr, 1975",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Kerr, 1998",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Kilgard & Merzenich, 1998",
+      "grade": "C",
+      "note": "동물(설치류) 기저핵 자극 기반 피질 지도 재조직 실험"
+    },
+    {
+      "key": "Killgore, 2010",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Kintsch & van Dijk, 1978",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Kintsch, 1998",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Klayman & Ha, 1987",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Klein et al., 2014",
+      "grade": "A",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Klein, 1998",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Klein, 2007",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 5회)"
+    },
+    {
+      "key": "Koehler, 1996",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 3회)"
+    },
+    {
+      "key": "Kohn, 1980",
+      "grade": "C",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Koriat & Bjork, 2005",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Koriat, 1997",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 3회)"
+    },
+    {
+      "key": "Koriat, Lichtenstein, & Fischhoff, 1980",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Kornell & Bjork, 2008",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Korzybski, 1933",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Kruger & Dunning, 1999",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Kuhn, 1991",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 3회)"
+    },
+    {
+      "key": "Kunda, 1990",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Kurzban et al., 2013",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 2회 인용)"
+    },
+    {
+      "key": "Kühberger, 1998",
+      "grade": "A",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Larkin & Simon, 1987",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Larkin et al., 1980",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Larrick, 2004",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Lazear, 2000",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 2회 인용)"
+    },
+    {
+      "key": "Lee, Padmanabhan, & Whang, 1997",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Lefgren et al., 2015",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 2회 인용)"
+    },
+    {
+      "key": "Legge et al., 2012",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Leroy, 2009",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 5회 인용)"
+    },
+    {
+      "key": "Levin et al., 1998",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Levinthal, 1997",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Levitt & Syverson, 2008",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 2회 인용)"
+    },
+    {
+      "key": "Lewandowsky, Oberauer, & Brown, 2009",
+      "grade": "B",
+      "note": "작업기억 시간 감쇠 대 간섭 모델 비교 종설·실험"
+    },
+    {
+      "key": "Lewis et al., 2018",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 3회)"
+    },
+    {
+      "key": "Li, 2000",
+      "grade": "C",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Lichtenstein et al., 1978",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 2회 인용)"
+    },
+    {
+      "key": "Lichtenstein, Fischhoff, & Phillips, 1982",
+      "grade": "B",
+      "note": "표준 근거등급 엄격 심사 정렬"
+    },
+    {
+      "key": "Liepert et al., 2000",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Lim & Dinges, 2010",
+      "grade": "A",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 4회)"
+    },
+    {
+      "key": "Lindley, 1956",
+      "grade": "P",
+      "note": "베이즈 실험 기대 정보량 이론 논문(Annals of Mathematical Statistics)"
+    },
+    {
+      "key": "Lindley, 1985",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Loewenstein, Thompson, & Gentner, 1999",
+      "grade": "B",
+      "note": "표준 근거등급 엄격 심사 정렬"
+    },
+    {
+      "key": "Lorch & Lorch, 1996",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Lord et al., 1979",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Lord, Lepper, & Preston, 1984",
+      "grade": "B",
+      "note": "반대 고려하기(Consider-the-opposite) 편향 교정"
+    },
+    {
+      "key": "Lovallo & Kahneman, 2003",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Lowenstein, 2000",
+      "grade": "C",
+      "note": "LTCM 붕괴 서사적 금융 저널리즘 저서(When Genius Failed)"
+    },
+    {
+      "key": "Luchins, 1942",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 3회)"
+    },
+    {
+      "key": "Luhmann, 1981",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Luhmann, 1997",
+      "grade": "P",
+      "note": "사회체계 이론·제텔카스텐 학술 방법론 원전(Die Gesellschaft der Gesellschaft)"
+    },
+    {
+      "key": "Luiten et al., 1980",
+      "grade": "A",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Lundeberg, 1987",
+      "grade": "C",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "MacGregor, Lichtenstein, & Slovic, 1988",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "MacKenzie & Spears, 2014",
+      "grade": "C",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "MacLean, Thorp, & Ziemba, 2011",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 3회 인용)"
+    },
+    {
+      "key": "Mach, 1897",
+      "grade": "P",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Macnamara, Hambrick, & Oswald, 2014",
+      "grade": "A",
+      "note": "의식적 연습 분산 설명력 메타분석"
+    },
+    {
+      "key": "Maguire et al., 2000",
+      "grade": "C",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Maguire et al., 2003",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 3회)"
+    },
+    {
+      "key": "Maguire, Woollett, & Spiers, 2006",
+      "grade": "C",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Mah et al., 2011",
+      "grade": "C",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Mahajan, 2010",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Malenka & Bear, 2004",
+      "grade": "B",
+      "note": "LTP/LTD 분자 기전 핵심 종설"
+    },
+    {
+      "key": "Malmendier & Tate, 2005",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Mandelbrot, 1963",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Mandelbrot, 1982",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Mangel & Samaniego, 1984",
+      "grade": "B",
+      "note": "코퍼스 표준 근거등급 SSOT 등재"
+    },
+    {
+      "key": "Manning et al., 1987",
+      "grade": "A",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 3회 인용)"
+    },
+    {
+      "key": "Mark et al., 2005",
+      "grade": "C",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Mark et al., 2008",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Marks, 2011",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Marshall, 1890",
+      "grade": "P",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Martínez, Mollica, & Gibson, 2022",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Mattson, 2008",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "McAfee & McMillan, 1996",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "McClelland et al., 1995",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "McDaniel & Butler, 2011",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "McDowell & Jacobs, 2017",
+      "grade": "A",
+      "note": "자연빈도 베이즈 추론 메타분석"
+    },
+    {
+      "key": "McNamara, 2000",
+      "grade": "B",
+      "note": "NASA 포토리딩 vs 일반 독서 통제 평가"
+    },
+    {
+      "key": "McNeil et al., 1982",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Meadows, 1999",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Meder et al., 2021",
+      "grade": "C",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Mehta et al., 1994",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Melby-Lervåg, Redick, & Hulme, 2016",
+      "grade": "A",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Mellers et al., 2014",
+      "grade": "A",
+      "note": "IARPA ACE 초예측 훈련·팀·추적 RCT"
+    },
+    {
+      "key": "Mellers et al., 2015",
+      "grade": "B",
+      "note": "초예측가 인지 특성 분석"
+    },
+    {
+      "key": "Menon & Uddin, 2010",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Mercier & Sperber, 2011",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 4회)"
+    },
+    {
+      "key": "Meselson & Stahl, 1958",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Messier, 2004",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Milgrom & Weber, 1982",
+      "grade": "P",
+      "note": "경제학 수리 모형: 경매 이론과 승자의 저주"
+    },
+    {
+      "key": "Miller, 1956",
+      "grade": "B",
+      "note": "Psychological Review 고전 종설: 단기 기억 청킹 7±2"
+    },
+    {
+      "key": "Milner, 1962",
+      "grade": "C",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Minto, 2009",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 5회)"
+    },
+    {
+      "key": "Mitchell, Russo, & Pennington, 1989",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 3회 인용)"
+    },
+    {
+      "key": "Mitler et al., 1988",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Monsell, 2003",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 3회 인용)"
+    },
+    {
+      "key": "Moore & Healy, 2008",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Moreau & Dahl, 2005",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Morewedge et al., 2015",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Mueller & Oppenheimer, 2014",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Mullen et al., 1991",
+      "grade": "A",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Munger, 1994",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Munger, 2005",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Murphy, 1973",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Murre & Dros, 2015",
+      "grade": "B",
+      "note": "에빙하우스 망각 곡선 현대 재현 실험"
+    },
+    {
+      "key": "Mussweiler, Strack, & Pfeiffer, 2000",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Myers, 1977",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "NHTSA & NASA, 2011",
+      "grade": "C",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Nader, Schafe, & Le Doux, 2000",
+      "grade": "C",
+      "note": "동물(설치류) 공포 기억 재공고화 실험"
+    },
+    {
+      "key": "Nagel, 1995",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Nash, 1950",
+      "grade": "P",
+      "note": "게임이론 공리적 증명: 비협력 게임 내쉬 균형"
+    },
+    {
+      "key": "Nation, 2001",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Nersessian, 2002",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Newell & Simon, 1972",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Nickerson, 1998",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 3회)"
+    },
+    {
+      "key": "Nielsen et al., 2013",
+      "grade": "B",
+      "note": "1,011명 fMRI 좌뇌/우뇌 성격론 반박"
+    },
+    {
+      "key": "Niv et al., 2007",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 2회 인용)"
+    },
+    {
+      "key": "Northcraft & Neale, 1987",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 2회 인용)"
+    },
+    {
+      "key": "Northey et al., 2018",
+      "grade": "A",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Nosek et al., 2018",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "O'Keefe & Dostrovsky, 1971",
+      "grade": "C",
+      "note": "동물(설치류) 해마 장소 세포 최초 기록"
+    },
+    {
+      "key": "O'Keefe, 1999",
+      "grade": "B",
+      "note": "일면 대 양면 설득 메시지 효과 비교 종설"
+    },
+    {
+      "key": "Odean, 1998",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Open Science Collaboration, 2015",
+      "grade": "A",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Ophir et al., 2009",
+      "grade": "C",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Oppenheimer, 2006",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Oppezzo & Schwartz, 2014",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Ostrom, 1990",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Paine, 1966",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Paine, 1969",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Paivio, 1971",
+      "grade": "B",
+      "note": "이중 부호화 이론"
+    },
+    {
+      "key": "Paivio, 1986",
+      "grade": "B",
+      "note": "이중 부호화 이론 통합 모노그래프(Mental Representations)"
+    },
+    {
+      "key": "Pareto, 1896",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Pashler et al., 2008",
+      "grade": "B",
+      "note": "학습 스타일(VAK) 근거 부재 평가"
+    },
+    {
+      "key": "Pearl, 2000",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Pearl, 2014",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Perfetti et al., 1999",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 3회)"
+    },
+    {
+      "key": "Peters, 2019",
+      "grade": "C",
+      "note": "코퍼스 표준 근거등급 SSOT 등재"
+    },
+    {
+      "key": "Philippou & Constantinou, 2014",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Phillips et al., 2017",
+      "grade": "C",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Piaget, 1952",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Pietschnig et al., 2010",
+      "grade": "A",
+      "note": "모차르트 효과 메타분석"
+    },
+    {
+      "key": "Pigou, 1920",
+      "grade": "P",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Pilcher & Huffcutt, 1996",
+      "grade": "A",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Pinkley et al., 1994",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Platt, 1964",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Polya, 1945",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Popper, 1934",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Popper, 1959",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Power et al., 1996",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 2회 인용)"
+    },
+    {
+      "key": "Pressley et al., 1987",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Pronin & Kugler, 2007",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Pronin, Lin, & Ross, 2002",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Pyc & Rawson, 2010",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Quine, 1951",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Raichle & Gusnard, 2002",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Rapoport, 1960",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Rasch & Born, 2013",
+      "grade": "B",
+      "note": "코퍼스 표준 근거등급 SSOT 등재"
+    },
+    {
+      "key": "Rasmussen et al., 2009",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Rayner et al., 2016",
+      "grade": "B",
+      "note": "안구 운동·속독 한계 종설 및 실증 종합"
+    },
+    {
+      "key": "Reason, 1990",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Reyna & Brainerd, 2008",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Ricardo, 1817",
+      "grade": "P",
+      "note": "고전 경제학 이론: 비교우위와 한계수확 체감"
+    },
+    {
+      "key": "Richland, Zur, & Holyoak, 2007",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Rochet & Tirole, 2003",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Roediger & Karpicke, 2006",
+      "grade": "B",
+      "note": "인출 연습 시험 효과 통제 실험"
+    },
+    {
+      "key": "Roediger, 1980",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Roese & Vohs, 2012",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Rogers, 1962",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Rohrer & Taylor, 2007",
+      "grade": "B",
+      "note": "코퍼스 표준 근거등급 SSOT 등재"
+    },
+    {
+      "key": "Rohrer, Dedrick, & Stershic, 2015",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Rosenthal, 1979",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Ross, 1977",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 3회)"
+    },
+    {
+      "key": "Rossouw et al., 2002",
+      "grade": "A",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Rothschild & Stiglitz, 1976",
+      "grade": "P",
+      "note": "경제학 이론 모형: 비대칭 정보 하 보험 시장 분리 균형"
+    },
+    {
+      "key": "Rouet & Britt, 2011",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Rowland, 2014",
+      "grade": "A",
+      "note": "인출 연습 메타분석"
+    },
+    {
+      "key": "Rozenblit & Keil, 2002",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 8회)"
+    },
+    {
+      "key": "Rubin, 1974",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Rubinstein et al., 2001",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Ruggeri et al., 2020",
+      "grade": "A",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 2회 인용)"
+    },
+    {
+      "key": "Sala & Gobet, 2019",
+      "grade": "A",
+      "note": "인지 훈련 2차 메타분석"
+    },
+    {
+      "key": "Samuelson & Zeckhauser, 1988",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Samuelson, 2004",
+      "grade": "P",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Sara, 2009",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Scheffer et al., 2009",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Schelling, 1960",
+      "grade": "P",
+      "note": "게임이론·초점 이론 고전 저서(갈등의 전략)"
+    },
+    {
+      "key": "Schelling, 1978",
+      "grade": "P",
+      "note": "사회역학·임계 모형 고전 저서(미시동기와 거시행동)"
+    },
+    {
+      "key": "Schmidt, 2016",
+      "grade": "C",
+      "note": "니클라스 루만 제텔카스텐 아카이브 전기·문헌 연구"
+    },
+    {
+      "key": "Schneier, 2000",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Scholz et al., 2009",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Schultz, Dayan, & Montague, 1997",
+      "grade": "C",
+      "note": "비인간 영장류 도파민 보상예측오류 전기생리학 연구"
+    },
+    {
+      "key": "Schwarz et al., 1991",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 2회 인용)"
+    },
+    {
+      "key": "Schwenk, 1990",
+      "grade": "A",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Scott, 1998",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Scott, Leritz, & Mumford, 2004",
+      "grade": "A",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Scoville & Milner, 1957",
+      "grade": "C",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Sedlmeier & Gigerenzer, 2001",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Seeley et al., 2007",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Sellier, Scopelliti, & Morewedge, 2019",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Shapiro, 2001",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Sharot et al., 2011",
+      "grade": "C",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Shenhav et al., 2013",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 2회 인용)"
+    },
+    {
+      "key": "Siebert, 2001",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Simmons et al., 2011",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Simon, 1955",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Simon, 1962",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Simon, 1973",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Simons et al., 2016",
+      "grade": "B",
+      "note": "두뇌 훈련 게임 방법론 리뷰"
+    },
+    {
+      "key": "Simonsohn et al., 2014",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Simonton, 2003",
+      "grade": "C",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Simpson, 1951",
+      "grade": "P",
+      "note": "코퍼스 표준 근거등급 SSOT 등재"
+    },
+    {
+      "key": "Sio & Ormerod, 2009",
+      "grade": "A",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Sio, Kotovsky, & Cagan, 2015",
+      "grade": "A",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Slamecka & Graf, 1978",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Sloan, 1996",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Slowiaczek & Clifton, 1980",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Smith et al., 1978",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Smith, 1776",
+      "grade": "P",
+      "note": "고전 경제학 이론: 국부론과 분업·규모의 경제"
+    },
+    {
+      "key": "Smith, 1962",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Smolen, Zhang, & Byrne, 2016",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Soll & Klayman, 2004",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Soll, Milkman, & Payne, 2015",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Spence, 1973",
+      "grade": "P",
+      "note": "경제학 이론 모형: 노동시장 신호 발송(Signaling)"
+    },
+    {
+      "key": "Spence, 1984",
+      "grade": "C",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Spiller, 2011",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Stampfer & Colditz, 1991",
+      "grade": "C",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Stango & Zinman, 2009",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 3회)"
+    },
+    {
+      "key": "Stanovich, 2011",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Stanovich, West, & Toplak, 2013",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Staw, 1976",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Sterman, 1989",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 3회)"
+    },
+    {
+      "key": "Sterman, 2000",
+      "grade": "B",
+      "note": "코퍼스 표준 근거등급 SSOT 등재"
+    },
+    {
+      "key": "Stickgold et al., 2000",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Stokes, 2001",
+      "grade": "C",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Stothart et al., 2015",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Strathern, 1997",
+      "grade": "P",
+      "note": "코퍼스 표준 근거등급 SSOT 등재"
+    },
+    {
+      "key": "Sulloway, 1982",
+      "grade": "C",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Sweeney & Sterman, 2000",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Sweller, 1988",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 4회)"
+    },
+    {
+      "key": "Szuhany et al., 2015",
+      "grade": "A",
+      "note": "운동과 BDNF 메타분석"
+    },
+    {
+      "key": "Söderlund et al., 2007",
+      "grade": "C",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Taleb, 2012",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 3회)"
+    },
+    {
+      "key": "Taleb, 2020",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 3회)"
+    },
+    {
+      "key": "Tanaka, Monahan, & Seals, 2001",
+      "grade": "A",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Taub et al., 1993",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Tayan, 2019",
+      "grade": "C",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Tetlock & Gardner, 2015",
+      "grade": "B",
+      "note": "코퍼스 표준 근거등급 SSOT 등재"
+    },
+    {
+      "key": "Tetlock, 2005",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Thompson & Schumann, 1987",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Thorp & Kassouf, 1967",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Thorp, 2006",
+      "grade": "B",
+      "note": "코퍼스 표준 근거등급 SSOT 등재"
+    },
+    {
+      "key": "Thorp, 2017",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Tietze, 2014",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Tinbergen, 1951",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Tom et al., 2007",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Tononi & Cirelli, 2006",
+      "grade": "B",
+      "note": "시냅스 항상성 가설(SHY) 핵심 종설"
+    },
+    {
+      "key": "Tononi & Cirelli, 2014",
+      "grade": "B",
+      "note": "수면과 시냅스 항상성 가설 확장 종설(Neuron)"
+    },
+    {
+      "key": "Toulmin, 1958",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Toulmin, Rieke, & Janik, 1979",
+      "grade": "P",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Trauer et al., 2015",
+      "grade": "A",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Troubat et al., 2009",
+      "grade": "C",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Tufte, 2003",
+      "grade": "C",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Turner et al., 2008",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Tversky & Kahneman, 1971",
+      "grade": "B",
+      "note": "소수의 법칙 표본 분산 오해 분석 논문(Psychological Bulletin)"
+    },
+    {
+      "key": "Tversky & Kahneman, 1974",
+      "grade": "B",
+      "note": "코퍼스 표준 근거등급 SSOT 등재"
+    },
+    {
+      "key": "Tversky & Kahneman, 1981",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Tversky & Kahneman, 1992",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Twardy, 2004",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Tweney, 1985",
+      "grade": "C",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "U.S. House Committee on Transportation and Infrastructure, 2020",
+      "grade": "C",
+      "note": "미국 하원 교통인프라위원회 보잉 737 MAX 공식 조사 보고서"
+    },
+    {
+      "key": "Uncapher & Wagner, 2018",
+      "grade": "C",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Uzzi et al., 2013",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Vadillo, Gold, & Osman, 2016",
+      "grade": "A",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Van Dongen et al., 2003",
+      "grade": "B",
+      "note": "코퍼스 표준 근거등급 SSOT 등재"
+    },
+    {
+      "key": "Vann, 2003",
+      "grade": "C",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Vaughan, 1996",
+      "grade": "C",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Veinott, Klein, & Wiggins, 2010",
+      "grade": "C",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Vendetti & Bunge, 2014",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Verhulst, 1838",
+      "grade": "P",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Vuori & Huy, 2016",
+      "grade": "C",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "W.K. Kellogg Foundation, 2004",
+      "grade": "P",
+      "note": "실무 프로그램 논리 모델(Logic Model) 개발 가이드"
+    },
+    {
+      "key": "Wagenaar & Sagaria, 1975",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 3회)"
+    },
+    {
+      "key": "Wagner et al., 2004",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Wagner et al., 2021",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Wald, 1980",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Walker et al., 2002",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Walton & Reed, 2005",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Ward et al., 2017",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 2회 인용)"
+    },
+    {
+      "key": "Ward, 1994",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Wason, 1960",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Wasserstein & Lazar, 2016",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Watkins & Watkins, 1975",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Weiss, 1997",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "West, Brown, & Enquist, 1997",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "West, Meserve, & Stanovich, 2012",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Westbrook & Braver, 2016",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Wheeler et al., 2020",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Williamson, 1967",
+      "grade": "P",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 2회 인용)"
+    },
+    {
+      "key": "Wilson et al., 2019",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Wineburg, 1991",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 3회)"
+    },
+    {
+      "key": "Wittmann et al., 2006",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 2회)"
+    },
+    {
+      "key": "Wolf et al., 2006",
+      "grade": "A",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Woollett & Maguire, 2011",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Yang et al., 2014",
+      "grade": "C",
+      "note": "동물(마우스) 수면 중 분지 특이적 수상돌기 가시 형성 이광자 영상"
+    },
+    {
+      "key": "Yoo et al., 2007",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Yule, 1926",
+      "grade": "P",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Zahavi, 1975",
+      "grade": "P",
+      "note": "진화이론 모형: 핸디캡 원리(비용이 수반된 신호)"
+    },
+    {
+      "key": "Zeevi et al., 2015",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Zell & Krizan, 2014",
+      "grade": "A",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Zhang & Norman, 1994",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "Zhu & Liu, 2018",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "Zipf, 1949",
+      "grade": "B",
+      "note": "본문·모델 실증 인용 자동 등재 (관측 1회)"
+    },
+    {
+      "key": "te Nijenhuis, van Vianen, & van der Flier, 2007",
+      "grade": "B",
+      "note": "표준 근거등급 엄격 심사 정렬"
+    },
+    {
+      "key": "van Gelder, 2005",
+      "grade": "P",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "van Gelder, 2015",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "van Gelder, Bissett, & Cumming, 2004",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 1회 인용)"
+    },
+    {
+      "key": "van Kesteren et al., 2012",
+      "grade": "B",
+      "note": "정규 서지 키 SSOT 등재 (코퍼스 3회 인용)"
+    }
+  ]
+}

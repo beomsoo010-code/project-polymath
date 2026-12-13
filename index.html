@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="POLYMATH">
+  <meta name="color-scheme" content="light dark">
+  <!-- PWA_ASSETS_START -->
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/icon-180.png">
+  <link rel="icon" type="image/svg+xml" href="./icons/icon-192.svg">
+  <!-- PWA_ASSETS_END -->
+  <script>
+    try {
+      const t = localStorage.getItem('polymath_color_scheme');
+      if (t === 'light' || t === 'dark') {
+        document.querySelector('meta[name="color-scheme"]').content = t;
+      }
+    } catch {}
+  </script>
+  <title>PROJECT POLYMATH OS — 전방위 사고 훈련 & 자가 진화 워크벤치</title>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">본문으로 바로 이동</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-badge" aria-hidden="true">PM</span>
+        <div>
+          <h1 class="brand-title">PROJECT POLYMATH OS</h1>
+          <p class="brand-sub">후천적 전방위 지능 재설계 · 자가 진화형 사고 훈련 워크벤치 (Zero-API Self-Contained)</p>
+        </div>
+      </div>
+
+      <div class="topbar-status">
+        <span id="status-stage" class="pill pill-stage">Stage 1 · Day 1/365</span>
+        <span id="status-version" class="pill pill-ver">지식베이스 v1.0</span>
+        <div class="theme-group" role="group" aria-label="화면 테마 선택">
+          <button type="button" class="btn-ghost btn-sm" id="btn-theme-cycle" title="테마 전환">테마: 시스템</button>
+        </div>
+      </div>
+    </div>
+
+    <nav class="main-nav" aria-label="엔진 탐색">
+      <div class="tablist" role="tablist" aria-label="PROJECT POLYMATH 모듈">
+        <button type="button" role="tab" id="tab-dashboard" aria-selected="true" aria-controls="panel-dashboard" data-tab="dashboard">엔진 5 · 365일 관제</button>
+        <button type="button" role="tab" id="tab-models" aria-selected="false" aria-controls="panel-models" data-tab="models">엔진 1 · 100대 모델·케이스</button>
+        <button type="button" role="tab" id="tab-bayes" aria-selected="false" aria-controls="panel-bayes" data-tab="bayes">엔진 2 · 베이즈 초예측</button>
+        <button type="button" role="tab" id="tab-fermi" aria-selected="false" aria-controls="panel-fermi" data-tab="fermi">엔진 3 · 페르미 랩</button>
+        <button type="button" role="tab" id="tab-memory" aria-selected="false" aria-controls="panel-memory" data-tab="memory">엔진 4 · 기억궁전·파인만</button>
+        <button type="button" role="tab" id="tab-bible" aria-selected="false" aria-controls="panel-bible" data-tab="bible">바이블 · 7부 28장</button>
+        <button type="button" role="tab" id="tab-evolution" aria-selected="false" aria-controls="panel-evolution" data-tab="evolution">엔진 6 · 자가검증·진화</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content" tabindex="-1" class="workspace">
+    <div id="global-banner" class="banner" role="status" aria-live="polite" hidden></div>
+
+    <section id="panel-dashboard" role="tabpanel" aria-labelledby="tab-dashboard" class="tab-panel"></section>
+    <section id="panel-models" role="tabpanel" aria-labelledby="tab-models" class="tab-panel" hidden></section>
+    <section id="panel-bayes" role="tabpanel" aria-labelledby="tab-bayes" class="tab-panel" hidden></section>
+    <section id="panel-fermi" role="tabpanel" aria-labelledby="tab-fermi" class="tab-panel" hidden></section>
+    <section id="panel-memory" role="tabpanel" aria-labelledby="tab-memory" class="tab-panel" hidden></section>
+    <section id="panel-bible" role="tabpanel" aria-labelledby="tab-bible" class="tab-panel" hidden></section>
+    <section id="panel-evolution" role="tabpanel" aria-labelledby="tab-evolution" class="tab-panel" hidden></section>
+  </main>
+
+  <nav id="mobile-bottom-nav" class="mobile-bottom-nav" aria-label="모바일 빠른 메뉴">
+    <button type="button" class="mobile-nav-btn" data-mobile-tab="dashboard" aria-label="엔진 5 365일 관제" aria-current="page">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg>
+      <span>관제</span>
+    </button>
+    <button type="button" class="mobile-nav-btn" data-mobile-tab="models" aria-label="엔진 1 100대 모델과 케이스">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="12" cy="18" r="3"/><path d="M8.5 7.5 10.8 15.3M15.5 7.5 13.2 15.3M9 6h6"/></svg>
+      <span>모델</span>
+    </button>
+    <button type="button" class="mobile-nav-btn" data-mobile-tab="bayes" aria-label="엔진 2 베이즈 초예측">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 20V4M3 20h18M6 16l4-6 4 3 5-8"/></svg>
+      <span>베이즈</span>
+    </button>
+    <button type="button" class="mobile-nav-btn" data-mobile-tab="fermi" aria-label="엔진 3 페르미 추정 랩">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 20h16M7 16v-5M12 16V7M17 16V4"/></svg>
+      <span>페르미</span>
+    </button>
+    <button type="button" class="mobile-nav-btn" data-mobile-tab="memory" aria-label="엔진 4 기억궁전과 파인만">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-7h6v7"/></svg>
+      <span>궁전</span>
+    </button>
+    <button type="button" class="mobile-nav-btn" data-mobile-tab="bible" aria-label="바이블 7부 28장">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+      <span>바이블</span>
+    </button>
+    <button type="button" class="mobile-nav-btn" data-mobile-tab="evolution" aria-label="엔진 6 자가검증과 진화">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v3M12 18v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M3 12h3M18 12h3M4.9 19.1 7 17M17 7l2.1-2.1"/><circle cx="12" cy="12" r="4"/></svg>
+      <span>진화</span>
+    </button>
+  </nav>
+
+  <dialog id="confirm-dialog" aria-labelledby="confirm-dialog-title">
+    <h1 id="confirm-dialog-title" class="dialog-title">확인</h1>
+    <p id="confirm-dialog-body" class="dialog-body"></p>
+    <form method="dialog" class="dialog-actions">
+      <button type="submit" value="cancel" class="btn-secondary" autofocus>취소</button>
+      <button type="submit" value="confirm" class="btn-danger" id="confirm-dialog-ok">실행</button>
+    </form>
+  </dialog>
+
+  <!-- STANDALONE_DATA_HOOK -->
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
